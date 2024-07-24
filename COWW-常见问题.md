@@ -1,5 +1,5 @@
 ## 1.[ERROR] you need to add the --collect-data=ntchat parameter
-关闭安全软件和windows defender，或者将运行时将生成的dat加入安全软件的信任名单，然后重新pip3 install ntchat
+说明dat文件已经被杀软杀了，关闭安全软件和windows defender，然后重新pip3 install ntchat。或者将运行时将生成的dat加入安全软件的信任名单，重新移回生成的目录。
 
 ## 2.ModuleNotFoundError: No module named '***'
 执行pip3 install -r requirements.txt，确认依赖均已安装。 执行pip3 install -r requirements-optional.txt，确认可选依赖均已安装，报错少什么依赖重新装什么。
